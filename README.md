@@ -1,85 +1,125 @@
-Hi, I’m Navneet Singh
+# Hi, I'm Navneet Singh
 
-Software Developer with 2+ years of experience building data-driven applications using Python, SQL, and Machine Learning. I enjoy working on real-world problems that combine backend development, data engineering, and applied AI.
+Software Developer moving into Applied AI Engineering, with 2+ years of experience building data-driven applications and a current focus on production-style LLM systems, RAG pipelines, AI agents, evaluation, and full-stack AI products.
 
-I’ve built and deployed projects involving fraud detection, NLP, and Retrieval-Augmented Generation (RAG) systems, with a focus on scalable APIs, clean data pipelines, and practical ML solutions.
+I like building AI systems that go beyond simple demos: systems with retrieval, structured outputs, evaluation, observability, human review, guardrails, and deployable APIs. My recent work includes GraphRAG, LangGraph multi-agent workflows, MCP tool servers, fine-tuned model experiments, and full-stack GenAI applications.
 
-Tech Stack
+## Current Focus
 
-Languages
-Python · SQL · JavaScript
+- Applied AI engineering
+- Retrieval-Augmented Generation
+- GraphRAG and hybrid retrieval
+- LangChain and LangGraph agents
+- LLM evaluation and observability
+- Human-in-the-loop AI workflows
+- FastAPI, Next.js, Docker, and cloud deployment
 
-Backend & Frameworks
-Django · Node.js · Express · LangChain
+## Tech Stack
 
-Data & Machine Learning
-scikit-learn · NLP · Isolation Forest · Feature Engineering · Model Evaluation
+### Languages
+Python · SQL · JavaScript · TypeScript
 
-AI & LLM Tools
-OpenAI API · Whisper · Embeddings · RAG Pipelines
+### AI and LLM Engineering
+LangChain · LangGraph · OpenAI API · Nebius · Whisper · Embeddings · RAG · GraphRAG · MCP · LLM-as-Judge · Prompt Engineering
 
-Databases
-PostgreSQL · SQLite · Firebase
+### Backend and Full Stack
+FastAPI · Django · Node.js · Express · REST APIs · Server-Sent Events · Next.js · React
 
-Data Visualization
-Power BI · Tableau · Excel
+### Data and Machine Learning
+scikit-learn · pandas · NLP · Isolation Forest · Feature Engineering · Model Evaluation · LoRA/Fine-Tuning Experiments
 
-DevOps & Deployment
-Git · GitHub · CI/CD · Render · Vercel
+### Databases and Retrieval
+PostgreSQL · SQLite · Firebase · Neo4j · ChromaDB · Vector Search · Cypher
 
-Featured Projects
+### DevOps and Deployment
+Git · GitHub · CI/CD · Docker · Vercel · Render · Cloud Deployment
 
-- RAG-Based AI Teaching Assistant
+### Visualization and BI
+Power BI · Tableau · Excel · Plotly · Streamlit
 
-Python · LangChain · Whisper · OpenAI API
+## Featured Projects
 
-Built a Retrieval-Augmented Generation system that converts video lectures into an interactive AI Q&A assistant
+### CLARA - Credit Loan Analysis & Review Agent
 
-Processed and indexed lecture transcripts using embeddings for context-aware responses
+LangGraph · LangChain · FastAPI · Next.js · Python · TypeScript · MCP · LangSmith-ready tracing
 
-Optimized chunking and retrieval logic to improve answer relevance
+Built a production-style multi-agent AI system for small-business loan review. CLARA coordinates specialist agents for term extraction, compliance checking, credit risk scoring, contradiction detection, counterfactual explanations, and human review packet generation.
 
-Automated data pipelines using Pandas and Joblib for scalable inference
+- Implemented a compiled LangGraph workflow with parallel specialist review and structured agent state.
+- Added human-in-the-loop governance with audit logs, reviewer rationale, escalation rules, and PDF review packets.
+- Designed evaluation workflows using controlled gold sets, ablations, judge agreement, calibration, drift checks, and failure analysis.
+- Improved live evaluation metrics from 98% to 100% final outcome, compliance, and risk-band accuracy after targeted calibration.
+- Added reliability and safety controls including request timeouts, upload validation, explicit failure events, API rate limiting, and conservative fallback behavior.
+- Built a read-only MCP evidence server for external agent/tool inspection of cases, policies, gold labels, and pipeline traces.
 
-- Credit Card Fraud Detection Web App
+Live Demo: https://clara-web-beta.vercel.app/
 
-Python · Django · scikit-learn
+### CohortBrain - GraphRAG Learning Intelligence System
 
-Developed and deployed a real-time fraud detection web application
+Python · LangChain · LangGraph · Neo4j · ChromaDB · Nebius · Streamlit · MCP
 
-Built REST APIs for transaction processing and ML inference
+Built a hybrid GraphRAG and Vector RAG system that converts 6 weeks of Agentic AI Bootcamp material into a searchable learning graph and vector index.
 
-Implemented anomaly detection using Isolation Forest
+- Processed live session transcripts, guest lectures, assignments, student questions, and office hours Q&A.
+- Built a Neo4j graph with 10,577 nodes, 35,305 relationships, and 2,669 vector documents.
+- Implemented routing between GraphRAG for relationship questions and Vector RAG for source-grounded explanations.
+- Designed graph entities for weeks, lectures, segments, student questions, guest speakers, companies, concepts, tools, projects, and resources.
+- Exposed the system as an MCP server with tools for hybrid Q&A, transcript search, graph lookup, read-only Cypher, and corpus stats.
+- Evaluated GraphRAG vs Vector RAG across representative questions, documenting latency, retrieved rows, sources, and retrieval strengths.
 
-Deployed on Render with version-controlled ML artifacts and CI testing
+### TicketRouter Ops Console
 
-Repo:https://github.com/navneet-singh2907/Fraud_Capstone
+Python · Streamlit · Qwen · LoRA · PEFT · Model Evaluation
 
+Built a fine-tuning and evaluation project for IT support ticket routing across 7 resolver queues.
 
-Professional Experience
+- Fine-tuned Qwen3-1.7B with a LoRA adapter for ticket classification.
+- Improved routing accuracy from a 24.8% baseline to 77.8% in the selected run.
+- Compared controlled experiment runs and documented failure modes by class.
+- Built a Streamlit ops console for single-ticket routing, batch routing, confidence thresholds, human review, run comparison, and model-card reporting.
 
-Software Developer | DITS
-Jan 2019 – Dec 2020
+### RAG-Based AI Teaching Assistant
 
-Developed scalable web applications using React, TypeScript, and Firebase
+Python · LangChain · Whisper · Embeddings · Streamlit · Local LLMs
 
-Designed role-based authentication and secure access control
+Built a local RAG assistant that converts video lectures into an interactive Q&A system.
 
-Integrated backend services with Firestore for real-time data handling
+- Transcribed video lectures with Whisper and converted segments into searchable chunks.
+- Used embeddings and cosine similarity to retrieve relevant transcript context.
+- Generated answers using local LLM workflows for privacy-conscious learning support.
+- Added timestamp-aware retrieval so answers can be traced back to lecture moments.
 
-Collaborated with cross-functional teams to deliver production-ready features
+### Credit Card Fraud Detection Web App
 
-Achievements
+Python · Django · scikit-learn · REST APIs · Render
 
-Taught 50+ underprivileged students Python and web development
+Developed and deployed a real-time fraud detection web application.
 
-Gold medalist in Boxing
+- Built REST APIs for transaction processing and ML inference.
+- Implemented anomaly detection using Isolation Forest.
+- Deployed on Render with version-controlled ML artifacts and CI testing.
 
-Let’s Connect
+Repo: https://github.com/navneet-singh2907/Fraud_Capstone
 
-Email: navnitgujjar@gmail.com
+## Professional Experience
 
-LinkedIn: linkedin.com/in/navneet-singh2907
+### Software Developer | DITS
 
-Portfolio: Navneetdatax.com
+Jan 2019 - Dec 2020
 
+- Developed scalable web applications using React, TypeScript, and Firebase.
+- Designed role-based authentication and secure access control.
+- Integrated backend services with Firestore for real-time data handling.
+- Collaborated with cross-functional teams to deliver production-ready features.
+
+## Achievements
+
+- Taught Python and web development to 50+ underprivileged students.
+- Gold medalist in Boxing.
+
+## Let's Connect
+
+Email: navnitgujjar@gmail.com  
+LinkedIn: https://www.linkedin.com/in/navneet-singh2907/  
+Portfolio: https://Navneetdatax.com  
+GitHub: https://github.com/navneet-singh2907
