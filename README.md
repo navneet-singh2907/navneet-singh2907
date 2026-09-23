@@ -131,21 +131,6 @@ GitHub: https://github.com/navneet-singh2907/Fraud_Capstone
 
 ## Professional experience
 
-### Full Stack Engineer (Remote) | Cryonex
-
-Mar 2026 - Present
-
-- Build and support customer-facing React and Next.js applications.
-- Work across frontend, backend, production releases, bug fixes, and ongoing maintenance.
-- Apply LLM-assisted development workflows to speed up implementation, debugging, testing, and delivery.
-
-### Software Developer | DITS
-
-Jan 2019 - Dec 2020
-
-- Built web applications using React, TypeScript, and Firebase.
-- Implemented role-based authentication and Firestore-backed real-time data workflows.
-- Worked with product teams to ship tested full-stack features.
 
 ## Open source
 
